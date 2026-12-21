@@ -1,0 +1,5 @@
+Task: expense-tracker
+Status: implemented
+Implementor: ruige
+
+This task tracks personal or business expenses and provides spending analytics.
