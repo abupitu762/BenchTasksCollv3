@@ -1,0 +1,5 @@
+Task: error-tracker
+Status: implemented
+Implementor: xiaochen_dev
+
+This task tracks and monitors errors in the system and provides real-time alerts.
