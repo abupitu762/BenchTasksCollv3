@@ -1,0 +1,5 @@
+Task: price-tracker
+Status: implemented
+Implementor: fan-dev
+
+This task tracks product prices and alerts users when prices drop.
